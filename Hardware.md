@@ -1,1 +1,0 @@
-Hardware instructions pages coming soon.
